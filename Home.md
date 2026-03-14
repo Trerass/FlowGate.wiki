@@ -23,7 +23,7 @@ The current repository contains a Django project with the main modules `flowgate
 - [Implemented Features](Implemented-Features)
 - [Mockups](Mockups)
 - [Repository](Repository)
-- [Spring 2 Video](https://youtu.be/6zVJsVkksDE)
+- [Sprint 2 Video](https://youtu.be/6zVJsVkksDE)
 
 ## Team
 - Juan Antonio Buendía
