@@ -30,4 +30,3 @@ The current repository contains a Django project with the main modules `flowgate
 - Juan Pablo Parra El Masri
 - Juan Esteban Peña Rojas
 - Jerónimo Contreras Sierra
-- Juan Pablo Ángel Cabal
