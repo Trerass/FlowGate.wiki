@@ -25,7 +25,7 @@ The current version of the repository includes:
 - [Implemented Features](Implemented-Features)
 - [Repository](Repository)
 - [Mockups](Mockups)
-- [Diseño de interfaz](Diseño-de-interfaz)
+- [Interface Design](Interface-Design)
 - [Sprint 2 Video](https://youtu.be/6zVJsVkksDE)
 
 ## Team
