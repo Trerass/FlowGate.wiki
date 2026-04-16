@@ -25,7 +25,7 @@ The current version of the repository includes:
 - [Mockups](Mockups)
 - [Diseño de interfaz](Diseño-de-interfaz)
 
-## Current Team
+## Team
 
 - Juan Antonio Buendia
 - Juan Pablo Parra El Masri
