@@ -1,5 +1,7 @@
 Welcome to the FlowGate wiki.
 
+[Sprint 1](https://docs.google.com/document/d/1LbXOAxUcfsHSfE8RgbCFu39w7fZbC7b6bP8NfU76Zh4/edit?tab=t.0)
+
 # FlowGate Wiki
 
 FlowGate is a Django-based web application focused on helping the university community understand parking congestion, parking availability, waiting time, and basic parking-related user flows before arriving on campus.
@@ -24,6 +26,7 @@ The current version of the repository includes:
 - [Repository](Repository)
 - [Mockups](Mockups)
 - [Diseño de interfaz](Diseño-de-interfaz)
+- [Sprint 2 Video](https://youtu.be/6zVJsVkksDE)
 
 ## Team
 
