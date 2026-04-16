@@ -1,85 +1,74 @@
 # Architecture and Data
 
-This section presents the architecture and data views of FlowGate for the current sprint deliverable.
+This page describes the current architecture of FlowGate after the latest project refactor.
 
-## 1.1 Deployment Diagram
+## Application Architecture
 
-![Deployment Diagram]
-![s2](https://github.com/user-attachments/assets/63278897-8033-46c3-a76e-c7e4b3b09dcc)
+FlowGate is organized as a Django project with two main modules:
 
+- `flowgate/`: global project configuration such as settings and root URL routing.
+- `parqueadero/`: domain application containing models, views, routes, templates, static files, services, and tests.
 
-### Deployment Description
-The current FlowGate repository is implemented as a Django web application. The system is organized around a web client interface, an application layer implemented in Django, and a local persistence layer based on SQLite. The architecture also considers integration with external services such as camera input, weather data, and digital payment providers as part of the target system design.
+## Current Layer Separation
 
-### Main Nodes
-- **Client Device / Browser**
-  - Accesses the FlowGate interface through the web application.
+The project was reorganized to improve maintainability and delivery quality. The current structure separates responsibilities into:
 
-- **Django Application Server**
-  - Runs the application logic, routing, and page rendering.
+- `parqueadero/views/`
+  Handles request/response logic by feature:
+  - `home.py`
+  - `auth.py`
+  - `profile.py`
+  - `history.py`
+  - `payments.py`
 
-- **Persistence Layer**
-  - Stores system data using SQLite in the current repository version.
+- `parqueadero/services/`
+  Contains reusable business/support logic:
+  - `parking_service.py` for parking data preparation
+  - `localization.py` for language and translation handling
 
-- **Camera Input Service**
-  - External source considered for parking and congestion-related data.
+- `parqueadero/templates/parqueadero/`
+  Contains the HTML templates for the app pages.
 
-- **Weather Data Service**
-  - External source considered for recommendation support.
+- `parqueadero/static/parqueadero/css/`
+  Centralizes page styling in CSS files instead of inline styles.
 
-- **External Payment Gateway**
-  - External service considered for digital parking payments.
+- `parqueadero/tests/`
+  Includes automated tests for models and views.
 
----
+## Routing
 
-## 1.2 Component Diagram
+The root project routes are defined in `flowgate/urls.py`, which delegates the application routes to `parqueadero/urls.py`.
 
-![Component Diagram]
-![s](https://github.com/user-attachments/assets/0839f4ae-454f-4216-8003-c2d282d83234)
+The current visible routes are:
 
+- `/`
+- `/login/`
+- `/logout/`
+- `/profile/`
+- `/history/`
+- `/payments/`
 
-### Component Description
+## Persistence Layer
 
-#### FlowGate Web Interface
-Provides the user-facing pages of the application.
+The project uses SQLite for local development and academic delivery purposes.
 
-#### Request Routing & Views
-Connects user requests with the corresponding business logic and templates.
+The current data model includes:
 
-#### User Authentication Module
-Represents the planned access-control component in the target architecture.
+- `Parqueadero`
+- `Entrada`
+- `PerfilUsuario`
+- `Vehiculo`
+- `Historial`
 
-#### Payment Processing Module
-Represents the planned parking payment component in the target architecture.
+These models allow the project to represent parking areas, entry queues, user profiles, vehicle information, and parking records.
 
-#### Smart Recommendation Engine
-Processes traffic and weather-related information to generate recommendations.
+## Architectural Improvement Summary
 
-#### Parking Status Manager
-Handles parking availability, occupancy logic, and waiting-time support.
+Compared with the previous repository organization, the current version:
 
-#### Persistence / Database
-Stores application data in the current implementation.
-
-#### Camera Input Service
-External component considered as an input source for parking data.
-
-#### Weather Data Service
-External component considered as an input source for recommendation support.
-
-#### External Payment Gateway
-External component considered for digital payment processing.
-
-### Architectural Note
-The current repository already includes implemented views for home, parking status, waiting time, heading-to-campus estimation, and recommendations. Some components shown in the diagram, such as authentication and payment processing, are included as part of the project’s target architecture and requirements, even if they are not fully exposed in the current URL configuration.
-
----
-
-## 1.3 Data Model
-
-![Data Model]
-![diagrama2](https://github.com/user-attachments/assets/82ba2aa1-f6da-4d93-b16a-edf161cbbba3)
-
-
-### Data Model Description
-The data model supports the storage of parking-related information, system records, and application persistence needs. The current repository includes an SQLite database file, which indicates a persistence layer already configured for local development. The target model of the project also considers entities related to parking status, users, and payment information as part of the complete system design.
+- removes duplicated and obsolete view files,
+- separates logic by responsibility,
+- centralizes reusable logic into services,
+- organizes templates under a proper namespace,
+- moves styles into static CSS files,
+- adds automated regression coverage.

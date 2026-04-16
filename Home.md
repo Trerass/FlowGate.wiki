@@ -1,32 +1,33 @@
-Welcome to the FlowGate wiki
-
-[Sprint 1](https://docs.google.com/document/d/1LbXOAxUcfsHSfE8RgbCFu39w7fZbC7b6bP8NfU76Zh4/edit?tab=t.0)
+Welcome to the FlowGate wiki.
 
 # FlowGate Wiki
 
-Welcome to the official wiki of **FlowGate**.
+FlowGate is a Django-based web application focused on helping the university community understand parking congestion, parking availability, waiting time, and basic parking-related user flows before arriving on campus.
 
-FlowGate is a smart parking management web application focused on helping the EAFIT community understand parking congestion, parking availability, estimated waiting time, and arrival recommendations before going to campus.
+## Current Project Summary
 
-## Project Summary
-According to the current repository and documentation, FlowGate is designed to:
-- visualize traffic congestion at parking entrances,
-- estimate parking availability,
-- provide waiting-time support,
-- show how many people are heading toward the university,
-- generate smart recommendations using traffic and weather-related information.
+The current version of the repository includes:
 
-The current repository contains a Django project with the main modules `flowgate` and `parqueadero`, along with the project entry point `manage.py` and a local SQLite database file.
+- a refactored Django project structure with clearer separation of responsibilities,
+- parking status visualization with occupancy and queue simulation,
+- user authentication and registration,
+- user profile and vehicle information views,
+- parking history view,
+- a basic payment flow simulation,
+- bilingual support for Spanish and English,
+- automated tests for core models and views.
 
-## Wiki Contents
+## Current Wiki Contents
+
 - [Architecture and Data](Architecture-and-Data)
 - [Implemented Features](Implemented-Features)
-- [Mockups](Mockups)
 - [Repository](Repository)
-- [Sprint 2 Video](https://youtu.be/6zVJsVkksDE)
+- [Mockups](Mockups)
+- [Diseño de interfaz](Diseño-de-interfaz)
 
-## Team
-- Juan Antonio Buendía
+## Current Team
+
+- Juan Antonio Buendia
 - Juan Pablo Parra El Masri
 - Juan Esteban Peña Rojas
-- Jerónimo Contreras Sierra
+- Jeronimo Contreras Sierra

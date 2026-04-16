@@ -1,28 +1,42 @@
 # Implemented Features
 
-This section summarizes the features that are currently visible in the repository implementation.
+This page summarizes the features currently implemented in the repository.
 
-## Current Django Structure
-The repository is currently organized as a Django project with:
-- `flowgate/`
-- `parqueadero/`
-- `manage.py`
-- `db.sqlite3`
+## Current Functional Features
 
-## Current URL Endpoints
-The current URL configuration exposes the following routes:
-- `/` → home page
-- `/parking/` → parking status page
-- `/wTime/` → waiting time page
-- `/recommendations/` → recommendation page
-- `/heading/` → heading-to-campus page
+- **Home dashboard**
+  Displays parking status, occupancy percentage, queue size by entrance, waiting time estimation, weather label, and congestion level.
 
-## Current Logic in Views
-The current implementation includes logic for:
-- parking availability calculation,
-- waiting time estimation,
-- random simulation of heading-to-campus values,
-- recommendation generation based on congestion and weather.
+- **Authentication flow**
+  Supports user login, logout, and sign up from the same access page.
 
-## Notes About the Current State
-The README describes broader goals such as parking payments, parking reservation, and smart recommendations. However, based on the visible URL configuration, the currently exposed implementation is centered on traffic status, waiting time, heading estimation, and recommendation-related views.
+- **User profile**
+  Displays personal information and registered vehicle information.
+
+- **Parking history**
+  Displays stored parking records associated with the authenticated user profile.
+
+- **Payment simulation**
+  Allows entering an amount and viewing a basic payment confirmation state.
+
+- **Language support**
+  Supports Spanish and English through the current localization layer.
+
+## Current Technical Improvements
+
+- Views are split by feature instead of being concentrated in a single file.
+- Business/support logic is moved to a dedicated services layer.
+- Templates are namespaced under `templates/parqueadero/`.
+- Styling is centralized in `static/parqueadero/css/`.
+- Automated tests validate key model and route behavior.
+
+## Current Automated Coverage
+
+The repository currently includes tests for:
+
+- vehicle pricing logic,
+- electric vehicle free-pricing behavior,
+- home view response,
+- payments view response,
+- protected profile access,
+- authenticated profile rendering.
