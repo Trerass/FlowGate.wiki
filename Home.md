@@ -22,6 +22,7 @@ The current version of the repository includes:
 ## Current Wiki Contents
 
 - [Architecture and Data](Architecture-and-Data)
+- [Diagrams](Diagrams)
 - [Implemented Features](Implemented-Features)
 - [Repository](Repository)
 - [Mockups](Mockups)
