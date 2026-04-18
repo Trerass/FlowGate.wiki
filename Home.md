@@ -26,7 +26,7 @@ The current version of the repository includes:
 - [Repository](Repository)
 - [Mockups](Mockups)
 - [Interface Design](Interface-Design)
-- [Sprint 2 Video](https://youtu.be/6zVJsVkksDE)
+- [Sprint 3 Video](https://youtu.be/WEQwNLcx7gQ)
 
 ## Team
 
