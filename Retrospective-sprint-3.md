@@ -1,0 +1,3 @@
+In this sprint 3, we had a major update regarding the interface—how we display information and, overall, how our app looks. That’s a very positive step, since we’re getting much closer to what we’re aiming for. There are still many things to improve and some details to add so that Flowgate functions the way we want it to.
+
+However, overall, we did a good job. For the next delivery, we should finish implementing everything we initially planned and also add additional features such as user editing or admin-side editing. We also need to refine some aspects of the current page view and better define how tasks are delegated.
