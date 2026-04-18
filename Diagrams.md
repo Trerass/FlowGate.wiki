@@ -5,7 +5,7 @@
 
 
 ## Data Model
-<img width="2833" height="2618" alt="mermaid-diagram (10)" src="https://github.com/user-attachments/assets/bd318fb8-ebfc-4a95-8049-d46e7d95d8ec" />
+<img width="627" height="594" alt="mermaid-diagram (10)" src="https://github.com/user-attachments/assets/bd318fb8-ebfc-4a95-8049-d46e7d95d8ec" />
 
 
 ## Deployment Diagram
