@@ -12,13 +12,9 @@ Tagline
 
 This is the color palette used in FlowGate.
 
-![WhatsApp Image 2026-04-09 at 10 44 59 AM](https://github.com/user-attachments/assets/1f507a89-9e5c-42fa-9571-e2fcd850c7e6)
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/7ffbb4cd-5245-43e3-bf1c-04e964d5d26c" />
 
-### Main Colors
 
-- Blue (`#667EEA`): Represents security, trust, and control.
-- Purple (`#764BA2`): Adds innovation and a modern technological style.
-- Light background (`#F8FAFC`): Improves interface clarity.
 
 ### Justification
 
