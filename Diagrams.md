@@ -9,4 +9,4 @@
 
 
 ## Deployment Diagram
-<img width="1274" height="1582" alt="mermaid-diagram (8)" src="https://github.com/user-attachments/assets/6a9c54df-553a-4e50-a537-52044f196f28" />
+<img width="726" height="562" alt="image" src="https://github.com/user-attachments/assets/595e1725-b7af-42f2-9d7f-1f9f8e885150" />
