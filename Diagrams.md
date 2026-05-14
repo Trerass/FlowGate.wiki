@@ -6,7 +6,8 @@
 
 
 ## Data Model
-<img width="627" height="594" alt="mermaid-diagram (10)" src="https://github.com/user-attachments/assets/bd318fb8-ebfc-4a95-8049-d46e7d95d8ec" />
+<img width="758" height="929" alt="WhatsApp Image 2026-05-14 at 12 34 15 AM" src="https://github.com/user-attachments/assets/f53b1635-4e09-4c0e-923f-0f58965b8c3e" />
+
 
 
 ## Deployment Diagram
