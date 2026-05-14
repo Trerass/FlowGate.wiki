@@ -1,0 +1,3 @@
+For this sprint, we worked better as a team, held multiple meetings, had smoother communication, and supported each other. Thanks to this, we successfully developed the program, achieving our goals.
+
+Significant improvements were made to the main requirements, and the requested features were implemented. The payments and "on my way" panels were improved, and the necessary administrator panel was created and is now fully functional.
