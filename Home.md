@@ -20,7 +20,7 @@ The current version of the repository includes:
 - automated tests for core models and views.
 
 ## Current sprint video
-- [Sprint 4 Video]https://www.youtube.com/watch?v=KW3pgrQcDJo
+- [Sprint 4 Video](https://www.youtube.com/watch?v=KW3pgrQcDJo)
 
 ## Team
 
