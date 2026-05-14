@@ -6,8 +6,7 @@
 
 
 ## Data Model
-<img width="910" height="919" alt="WhatsApp Image 2026-05-14 at 12 26 36 AM" src="https://github.com/user-attachments/assets/c782237b-1c0e-46fa-9248-2dc01a7913b6" />
-<img width="730" height="584" alt="WhatsApp Image 2026-05-14 at 12 26 52 AM" src="https://github.com/user-attachments/assets/cc34af40-4aa7-49bd-a778-d41ae272a23f" />
+<img width="2913" height="3887" alt="mermaid-diagram-2026-05-14-005239" src="https://github.com/user-attachments/assets/b0a7ddd1-d9a7-4148-a6b1-15af71c181a7" />
 
 
 
