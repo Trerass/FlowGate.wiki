@@ -19,14 +19,7 @@ The current version of the repository includes:
 - bilingual support for Spanish and English,
 - automated tests for core models and views.
 
-## Current Wiki Contents
-
-- [Architecture and Data](Architecture-and-Data)
-- [Diagrams](Diagrams)
-- [Implemented Features](Implemented-Features)
-- [Repository](Repository)
-- [Mockups](Mockups)
-- [Interface Design](Interface-Design)
+## Current sprint video
 - [Sprint 4 Video](aqui va link de youtube)
 
 ## Team
