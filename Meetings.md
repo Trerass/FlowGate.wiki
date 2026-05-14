@@ -1,3 +1,3 @@
 Weekly Meetings
 
-**[Insert Meeting Minutes Template Here]**
+**[Insert Meetings Here]**
