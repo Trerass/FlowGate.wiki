@@ -10,5 +10,4 @@
 
 ## Deployment Diagram
 
-
-<img width="726" height="562" alt="image" src="https://github.com/user-attachments/assets/595e1725-b7af-42f2-9d7f-1f9f8e885150" />
+<img width="1422" height="1106" alt="dc98981e-2c0f-42b5-b38b-99e7d86b7b4c" src="https://github.com/user-attachments/assets/f8feed03-a883-43c2-87e0-09d67af2b77e" />
