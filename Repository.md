@@ -4,76 +4,203 @@
 
 [FlowGate Repository](https://github.com/Trerass/FlowGate)
 
-## Current Repository Overview
-
-The repository contains a Django web application focused on parking congestion awareness and basic parking-related user flows for a university environment.
-
-After the latest cleanup and refactor, the repository is organized as follows:
-
-```text
+## Overview
+Flowgate is a web application designed to track and visualize traffic congestion at the entrances of parking areas outside the university. The platform helps car owners make better decisions before heading to campus by providing real-time traffic insights, parking management options, and smart recommendations.
+ 
+With Flowgate, users can:
+- Check the current traffic status at parking entrances.
+- See how many people are currently heading toward the university in real time.
+- Recharge their wallet through Wompi Colombia.
+- Reserve a parking spot in advance.
+- Receive recommendations based on traffic conditions and Medellin's weather forecast.
+The goal of Flowgate is to reduce congestion, improve parking efficiency, and enhance the overall commuting experience for university drivers.
+ 
+---
+ 
+## Features
+- **Traffic Severity Indicator**: Visual representation (bar) showing the level of traffic congestion at parking entrances.
+- **Real-Time Traffic Flow**: Live count of people currently on their way to the university.
+- **Parking Payments**: Secure COP wallet recharges through Wompi Colombia.
+- **Smart Recommendations**: Personalized recommendations based on traffic conditions and local weather forecasts.
+---
+ 
+## Tech Stack
+- **Language & Framework**: Python 3.12 · Django 5
+- **Frontend**: Bootstrap 5
+- **Database**: SQLite (can be swapped for PostgreSQL or MySQL in production)
+- **Image Handling**: Pillow ≥ 10
+---
+ 
+## Repository Structure
+ 
+```
 FlowGate/
-├─ flowgate/
-│  ├─ settings.py
-│  ├─ urls.py
-│  └─ ...
-├─ parqueadero/
-│  ├─ models.py
-│  ├─ admin.py
-│  ├─ urls.py
-│  ├─ views/
-│  ├─ services/
-│  ├─ templates/parqueadero/
-│  ├─ static/parqueadero/css/
-│  ├─ tests/
-│  └─ migrations/
-├─ manage.py
-├─ requirements.txt
-└─ README.md
+├── flowgate/                        # Django project configuration
+│   ├── settings.py                  # Global settings (DB, installed apps, env vars)
+│   ├── urls.py                      # Root URL dispatcher
+│   ├── asgi.py                      # ASGI entry point
+│   └── wsgi.py                      # WSGI entry point
+│
+├── parqueadero/                     # Main application
+│   ├── models.py                    # Data models (Parqueadero, Entrada, Vehiculo,
+│   │                                #   PerfilUsuario, Wallet, RechargeTransaction,
+│   │                                #   MetodoPago, Historial, AvisoEnCamino)
+│   ├── admin.py                     # Django admin configuration
+│   ├── apps.py                      # App configuration
+│   ├── urls.py                      # App-level URL patterns
+│   │
+│   ├── views/                       # Views split by feature
+│   │   ├── __init__.py              # Re-exports all views
+│   │   ├── home.py                  # Dashboard / main screen
+│   │   ├── auth.py                  # Login and logout
+│   │   ├── heading.py               # "On my way" flow and status polling
+│   │   ├── profile.py               # User profile and vehicle management
+│   │   ├── history.py               # Entry/exit history
+│   │   ├── payments.py              # Wallet, recharge, Wompi and demo flows
+│   │   └── admin_panel.py           # Custom admin dashboard
+│   │
+│   ├── services/                    # Business logic layer
+│   │   ├── parking_service.py       # Occupancy, queue, and capacity logic
+│   │   ├── weather_service.py       # Open-Meteo API integration
+│   │   ├── payments.py              # Shared payment helpers (apply status, credit wallet)
+│   │   ├── demo_payments.py         # Academic demo payment resolution
+│   │   ├── wompi.py                 # Wompi Colombia API client and webhook validation
+│   │   └── localization.py          # UI string translations (es / en)
+│   │
+│   ├── templates/parqueadero/       # HTML templates
+│   │   ├── base.html                # Base layout (navbar, Bootstrap, static assets)
+│   │   ├── home.html                # Dashboard with traffic indicators and recommendations
+│   │   ├── heading.html             # "On my way" declaration screen
+│   │   ├── profile.html             # Profile and vehicle registration
+│   │   ├── history.html             # Parking history table
+│   │   ├── payments.html            # Wallet balance and recharge UI
+│   │   ├── admin_panel.html         # Admin control panel
+│   │   └── login.html               # Login form
+│   │
+│   ├── static/parqueadero/          # Static assets
+│   │   ├── css/                     # Per-page stylesheets
+│   │   │   ├── base.css
+│   │   │   ├── home.css
+│   │   │   ├── heading.css
+│   │   │   ├── profile.css
+│   │   │   ├── history.css
+│   │   │   ├── payments.css
+│   │   │   ├── admin_panel.css
+│   │   │   └── auth.css
+│   │   ├── js/
+│   │   │   └── app.js               # Front-end interactivity (polling, modals)
+│   │   └── img/
+│   │       └── logo.PNG
+│   │
+│   ├── templatetags/                # Custom Django template tags
+│   │   └── query_params.py          # Tag for preserving query params in pagination
+│   │
+│   ├── tests/                       # Automated test suite
+│   │   ├── test_models.py           # Model unit tests
+│   │   ├── test_views.py            # View integration tests
+│   │   ├── test_weather_service.py  # Weather service tests
+│   │   └── test_wompi_service.py    # Wompi client tests
+│   │
+│   └── migrations/                  # Database migrations (0001 → 0010)
+│
+├── wiki/
+│   └── Sprint-4-Deliverable.md      # Sprint 4 requirements, design, and retrospective
+│
+├── db.sqlite3                       # Local development database (not committed to production)
+├── manage.py                        # Django management entry point
+├── requirements.txt                 # Python dependencies
+└── README.md
 ```
-
-## Technology Stack
-
-- Python 3.12
-- Django 5.2.11
-- SQLite
-- HTML/CSS
-
-## Current Execution Instructions
-
-### Clone the repository
-
+ 
+---
+ 
+## Quick Start
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/Trerass/FlowGate.git
+   cd FlowGate
+   ```
+ 
+2. Create and activate a virtual environment:
+   ```bash
+   python -m venv .venv
+   .venv\Scripts\activate
+   ```
+ 
+3. Install dependencies:
+   ```bash
+   pip install -r requirements.txt
+   ```
+ 
+4. Apply migrations:
+   ```bash
+   python manage.py migrate
+   ```
+ 
+5. Run the development server:
+   ```bash
+   python manage.py runserver
+   ```
+ 
+6. Open the application:
+   ```text
+   http://127.0.0.1:8000/
+   ```
+ 
+### Weather data
+FlowGate uses the Open-Meteo forecast API for current weather on the dashboard. No API key is required.
+ 
+By default the coordinates point to the La Aguacatala area in Medellin. You can override them before running the server:
+ 
 ```bash
-git clone https://github.com/Trerass/FlowGate.git
-cd FlowGate
+set FLOWGATE_WEATHER_LATITUDE=6.198763
+set FLOWGATE_WEATHER_LONGITUDE=-75.5772014
 ```
-
-### Create and activate a virtual environment
-
+ 
+If the API is unavailable, the app keeps running with a fixed fallback instead of random weather values.
+ 
+---
+ 
+## Payments
+FlowGate supports two payment providers:
+ 
+- `PAYMENT_PROVIDER=demo`: academic mode. It works locally with SQLite and no external keys.
+- `PAYMENT_PROVIDER=wompi`: Wompi Colombia sandbox/production mode, only when Wompi keys are configured.
+The app never stores card numbers, CVV, PSE data, Nequi credentials, or Bancolombia credentials. A recharge is first saved as `PENDING` and the wallet balance only changes after the backend marks the transaction as `APPROVED`.
+ 
+For the academic demo used in class:
+ 
 ```bash
-python -m venv .venv
-.venv\Scripts\activate
+set PAYMENT_PROVIDER=demo
 ```
-
-### Install dependencies
-
+ 
+For Wompi sandbox, create these environment variables before running the server:
+ 
+ 
 ```bash
-pip install -r requirements.txt
+set PAYMENT_PROVIDER=wompi
+set WOMPI_ENV=sandbox
+set WOMPI_PUBLIC_KEY=pub_test_xxxxxxxxxxxxxxxxx
+set WOMPI_PRIVATE_KEY=prv_test_xxxxxxxxxxxxxxxxx
+set WOMPI_INTEGRITY_SECRET=xxxxxxxxxxxxxxxxx
+set WOMPI_EVENTS_SECRET=xxxxxxxxxxxxxxxxx
+set APP_BASE_URL=http://127.0.0.1:8000
 ```
-
-### Apply migrations
-
-```bash
-python manage.py migrate
-```
-
-### Run the development server
-
-```bash
-python manage.py runserver
-```
-
-### Access the application
-
-```text
-http://127.0.0.1:8000/
-```
+ 
+Production should use production Wompi keys, `PAYMENT_PROVIDER=wompi`, `WOMPI_ENV=production`, `DJANGO_DEBUG=False`, a strong `DJANGO_SECRET_KEY`, and a public HTTPS `APP_BASE_URL`.
+ 
+### Sandbox flow
+1. Run migrations and start Django:
+   ```bash
+   python manage.py migrate
+   python manage.py runserver
+   ```
+2. Log in and open `http://127.0.0.1:8000/payments/?tab=recharge`.
+3. Enter a COP amount, for example `$ 20.000 COP`.
+4. In `PAYMENT_PROVIDER=demo`, approve, reject, or cancel the academic transaction in the modal.
+5. In `PAYMENT_PROVIDER=wompi`, continue to Wompi Checkout. After Wompi redirects back, FlowGate verifies the transaction from the backend and updates the wallet only if the status is `APPROVED`.
+### Payment endpoints
+- `POST /payments/recharge/`: creates a pending recharge and returns to the confirmation modal.
+- `POST /payments/demo/`: resolves an academic demo payment as approved, declined, or voided.
+- `GET /payments/wompi/return/`: Wompi redirect URL; verifies transaction status before crediting the wallet.
+- `POST /payments/wompi/webhook/`: Wompi event receiver; validates the event checksum before updating local status.
