@@ -1,7 +1,8 @@
 # Diagrams
 
-## [Component Diagram](https://github.com/user-attachments/files/26857384/flowgate_component_diagram.html)
-<img width="627" height="594" alt="image" src="https://github.com/user-attachments/assets/36b6c241-9d9d-4f35-a3d8-49eae090676e" />
+## [Component Diagram]
+<img width="1396" height="1127" alt="WhatsApp Image 2026-05-14 at 12 01 37 AM" src="https://github.com/user-attachments/assets/aada18ea-7d50-49f5-bccc-681c648acbe8" />
+
 
 
 ## Data Model
@@ -9,5 +10,5 @@
 
 
 ## Deployment Diagram
+<img width="1422" height="1106" alt="WhatsApp Image 2026-05-14 at 12 02 30 AM" src="https://github.com/user-attachments/assets/1f59df99-fe39-4a23-953e-acb7200950d1" />
 
-<img width="1422" height="1106" alt="dc98981e-2c0f-42b5-b38b-99e7d86b7b4c" src="https://github.com/user-attachments/assets/f8feed03-a883-43c2-87e0-09d67af2b77e" />
