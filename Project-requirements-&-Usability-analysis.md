@@ -50,10 +50,6 @@
 -  **Queue Specification:** Clarify what's in queue (implemented)
 -  **Interactive Maps:** Implement Waze-like interactive map integration for entrance navigation (not implemented)
 
-**Usability Requirements Summary:**
-- Pending Validation: 5/5
-- Recommended Enhancements: 4 new features identified
-
 ---
 
 ### 1.3 Database Requirements (DBR)
