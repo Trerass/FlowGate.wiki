@@ -3,7 +3,7 @@
 |--------|-------------------------|--------|--------|-------|
 | **FR-01** | Display parking entrance status on main screen |  Yes | Sprint 1 | Fully implemented and operational |
 | **FR-02** | Represent traffic congestion levels for entrances |  Yes | Sprint 1 | Visual indicators working |
-| **FR-03** | Update data automatically when new vehicle count received | ⚠️ Partial | Sprint 1 | Uses stored values and trip notices; no real sensor/camera integration yet |
+| **FR-03** | Update data automatically when new vehicle count received |  Partial | Sprint 1 | Uses stored values and trip notices; no real sensor/camera integration yet |
 | **FR-04** | Calculate estimated waiting time based on vehicle count |  Yes (Modified) | Sprint 1 | Dynamic calculation implemented (not fixed 10-min formula) |
 | **FR-05** | Display estimated waiting time for each entrance |  Yes | Sprint 1 | Fully implemented |
 | **FR-06** | Display number of users heading to university |  Yes | Sprint 3 | Functional and displayed on dashboard |
